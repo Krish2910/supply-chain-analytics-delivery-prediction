@@ -1,0 +1,14 @@
+Shipping Mode,Days for shipment (scheduled),Days for shipping (real),order_items,late_count
+First Class,1,2,27814,26513
+Same Day,0,0,5080,0
+Same Day,0,1,4657,4454
+Second Class,2,2,7138,0
+Second Class,2,3,7065,6759
+Second Class,2,4,6978,6759
+Second Class,2,5,7052,6772
+Second Class,2,6,6983,6697
+Standard Class,4,2,21666,0
+Standard Class,4,3,21700,0
+Standard Class,4,4,21535,0
+Standard Class,4,5,21111,20231
+Standard Class,4,6,21740,20792
