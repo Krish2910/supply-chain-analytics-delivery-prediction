@@ -1,0 +1,720 @@
+{
+  "kpi_summary": [
+    {
+      "total_order_items": 180519,
+      "total_unique_orders": 65752,
+      "late_delivery_pct": 54.83,
+      "non_late_pct": 45.17,
+      "avg_scheduled_days": 2.93,
+      "avg_actual_days": 3.5,
+      "total_sales": 36784735.01,
+      "total_profit": 3966902.97,
+      "profit_margin_pct": 10.78
+    }
+  ],
+  "shipping_mode_performance": [
+    {
+      "shipping_mode": "First Class",
+      "order_items": 27814,
+      "unique_orders": 10079,
+      "late_items": 26513,
+      "late_delivery_pct": 95.32,
+      "avg_scheduled_days": 1.0,
+      "avg_actual_days": 2.0,
+      "avg_delay_gap_days": 1.0,
+      "total_sales": 5674369.76,
+      "total_profit": 643121.92
+    },
+    {
+      "shipping_mode": "Second Class",
+      "order_items": 35216,
+      "unique_orders": 12778,
+      "late_items": 26987,
+      "late_delivery_pct": 76.63,
+      "avg_scheduled_days": 2.0,
+      "avg_actual_days": 3.99,
+      "avg_delay_gap_days": 1.99,
+      "total_sales": 7145444.82,
+      "total_profit": 750308.17
+    },
+    {
+      "shipping_mode": "Same Day",
+      "order_items": 9737,
+      "unique_orders": 3571,
+      "late_items": 4454,
+      "late_delivery_pct": 45.74,
+      "avg_scheduled_days": 0.0,
+      "avg_actual_days": 0.48,
+      "avg_delay_gap_days": 0.48,
+      "total_sales": 1942528.56,
+      "total_profit": 203018.43
+    },
+    {
+      "shipping_mode": "Standard Class",
+      "order_items": 107752,
+      "unique_orders": 39324,
+      "late_items": 41023,
+      "late_delivery_pct": 38.07,
+      "avg_scheduled_days": 4.0,
+      "avg_actual_days": 4.0,
+      "avg_delay_gap_days": -0.0,
+      "total_sales": 22022391.88,
+      "total_profit": 2370454.45
+    }
+  ],
+  "market_performance": [
+    {
+      "market": "Europe",
+      "order_items": 50252,
+      "unique_orders": 18561,
+      "late_delivery_pct": 55.21,
+      "total_sales": 10872396.8,
+      "total_profit": 1169442.96
+    },
+    {
+      "market": "Pacific Asia",
+      "order_items": 41260,
+      "unique_orders": 17577,
+      "late_delivery_pct": 55.05,
+      "total_sales": 8273743.74,
+      "total_profit": 857753.44
+    },
+    {
+      "market": "USCA",
+      "order_items": 25799,
+      "unique_orders": 8579,
+      "late_delivery_pct": 54.8,
+      "total_sales": 5066528.71,
+      "total_profit": 564313.78
+    },
+    {
+      "market": "Africa",
+      "order_items": 11614,
+      "unique_orders": 3854,
+      "late_delivery_pct": 54.59,
+      "total_sales": 2294452.93,
+      "total_profit": 252071.18
+    },
+    {
+      "market": "LATAM",
+      "order_items": 51594,
+      "unique_orders": 17181,
+      "late_delivery_pct": 54.36,
+      "total_sales": 10277612.84,
+      "total_profit": 1123321.61
+    }
+  ],
+  "top_risk_regions": [
+    {
+      "order_region": "Central Africa",
+      "market": "Africa",
+      "order_items": 1677,
+      "unique_orders": 556,
+      "late_delivery_pct": 57.96,
+      "avg_delay_gap_days": 0.64,
+      "total_sales": 327263.02
+    },
+    {
+      "order_region": "South Asia",
+      "market": "Pacific Asia",
+      "order_items": 7731,
+      "unique_orders": 3335,
+      "late_delivery_pct": 56.27,
+      "avg_delay_gap_days": 0.6,
+      "total_sales": 1553680.92
+    },
+    {
+      "order_region": "East Africa",
+      "market": "Africa",
+      "order_items": 1852,
+      "unique_orders": 613,
+      "late_delivery_pct": 55.94,
+      "avg_delay_gap_days": 0.57,
+      "total_sales": 376234.9
+    },
+    {
+      "order_region": "Western Europe",
+      "market": "Europe",
+      "order_items": 27109,
+      "unique_orders": 10010,
+      "late_delivery_pct": 55.85,
+      "avg_delay_gap_days": 0.6,
+      "total_sales": 5894380.77
+    },
+    {
+      "order_region": "South of USA",
+      "market": "USCA",
+      "order_items": 4045,
+      "unique_orders": 1345,
+      "late_delivery_pct": 55.77,
+      "avg_delay_gap_days": 0.58,
+      "total_sales": 785783.95
+    },
+    {
+      "order_region": "East of USA",
+      "market": "USCA",
+      "order_items": 6915,
+      "unique_orders": 2323,
+      "late_delivery_pct": 55.66,
+      "avg_delay_gap_days": 0.58,
+      "total_sales": 1371111.99
+    },
+    {
+      "order_region": "Eastern Europe",
+      "market": "Europe",
+      "order_items": 3920,
+      "unique_orders": 1292,
+      "late_delivery_pct": 55.66,
+      "avg_delay_gap_days": 0.58,
+      "total_sales": 774266.57
+    },
+    {
+      "order_region": "Southeast Asia",
+      "market": "Pacific Asia",
+      "order_items": 9539,
+      "unique_orders": 4356,
+      "late_delivery_pct": 55.53,
+      "avg_delay_gap_days": 0.56,
+      "total_sales": 1932495.57
+    },
+    {
+      "order_region": "Central Asia",
+      "market": "Pacific Asia",
+      "order_items": 553,
+      "unique_orders": 184,
+      "late_delivery_pct": 55.33,
+      "avg_delay_gap_days": 0.65,
+      "total_sales": 109839.93
+    },
+    {
+      "order_region": "West Asia",
+      "market": "Pacific Asia",
+      "order_items": 6009,
+      "unique_orders": 2022,
+      "late_delivery_pct": 55.28,
+      "avg_delay_gap_days": 0.57,
+      "total_sales": 1174671.78
+    }
+  ],
+  "delivery_status_breakdown": [
+    {
+      "delivery_status": "Late delivery",
+      "order_items": 98977,
+      "unique_orders": 36048,
+      "share_pct": 54.83
+    },
+    {
+      "delivery_status": "Advance shipping",
+      "order_items": 41592,
+      "unique_orders": 15127,
+      "share_pct": 23.04
+    },
+    {
+      "delivery_status": "Shipping on time",
+      "order_items": 32196,
+      "unique_orders": 11722,
+      "share_pct": 17.84
+    },
+    {
+      "delivery_status": "Shipping canceled",
+      "order_items": 7754,
+      "unique_orders": 2855,
+      "share_pct": 4.3
+    }
+  ],
+  "segment_performance": [
+    {
+      "customer_segment": "Consumer",
+      "order_items": 93504,
+      "unique_orders": 34119,
+      "late_delivery_pct": 54.81,
+      "total_sales": 19095790.16,
+      "total_profit": 2073487.67,
+      "avg_discount_pct": 10.16
+    },
+    {
+      "customer_segment": "Corporate",
+      "order_items": 54789,
+      "unique_orders": 19856,
+      "late_delivery_pct": 54.72,
+      "total_sales": 11168406.84,
+      "total_profit": 1202574.96,
+      "avg_discount_pct": 10.16
+    },
+    {
+      "customer_segment": "Home Office",
+      "order_items": 32226,
+      "unique_orders": 11777,
+      "late_delivery_pct": 55.07,
+      "total_sales": 6520538.02,
+      "total_profit": 690840.34,
+      "avg_discount_pct": 10.19
+    }
+  ],
+  "top_categories": [
+    {
+      "category_name": "Fishing",
+      "order_items": 17325,
+      "total_sales": 6929653.69,
+      "total_profit": 756220.77,
+      "profit_margin_pct": 10.91,
+      "late_delivery_pct": 54.93
+    },
+    {
+      "category_name": "Cleats",
+      "order_items": 24551,
+      "total_sales": 4431942.78,
+      "total_profit": 494636.92,
+      "profit_margin_pct": 11.16,
+      "late_delivery_pct": 54.97
+    },
+    {
+      "category_name": "Camping & Hiking",
+      "order_items": 13729,
+      "total_sales": 4118425.57,
+      "total_profit": 427455.57,
+      "profit_margin_pct": 10.38,
+      "late_delivery_pct": 54.53
+    },
+    {
+      "category_name": "Cardio Equipment",
+      "order_items": 12487,
+      "total_sales": 3694843.2,
+      "total_profit": 383011.1,
+      "profit_margin_pct": 10.37,
+      "late_delivery_pct": 54.5
+    },
+    {
+      "category_name": "Women's Apparel",
+      "order_items": 21035,
+      "total_sales": 3147800.0,
+      "total_profit": 350421.03,
+      "profit_margin_pct": 11.13,
+      "late_delivery_pct": 54.56
+    },
+    {
+      "category_name": "Water Sports",
+      "order_items": 15540,
+      "total_sales": 3113844.68,
+      "total_profit": 325146.96,
+      "profit_margin_pct": 10.44,
+      "late_delivery_pct": 54.81
+    },
+    {
+      "category_name": "Men's Footwear",
+      "order_items": 22246,
+      "total_sales": 2891757.66,
+      "total_profit": 311902.82,
+      "profit_margin_pct": 10.79,
+      "late_delivery_pct": 54.49
+    },
+    {
+      "category_name": "Indoor/Outdoor Games",
+      "order_items": 19298,
+      "total_sales": 2888993.91,
+      "total_profit": 318451.43,
+      "profit_margin_pct": 11.02,
+      "late_delivery_pct": 54.75
+    },
+    {
+      "category_name": "Shop By Sport",
+      "order_items": 10984,
+      "total_sales": 1309522.04,
+      "total_profit": 129813.96,
+      "profit_margin_pct": 9.91,
+      "late_delivery_pct": 55.15
+    },
+    {
+      "category_name": "Computers",
+      "order_items": 442,
+      "total_sales": 663000.0,
+      "total_profit": 69656.81,
+      "profit_margin_pct": 10.51,
+      "late_delivery_pct": 50.68
+    }
+  ],
+  "discount_impact": [
+    {
+      "discount_band": "0%",
+      "order_items": 10028,
+      "total_sales": 2042369.18,
+      "total_profit": 267412.4,
+      "avg_profit_per_item": 26.67,
+      "loss_making_pct": 18.38,
+      "late_delivery_pct": 55.82
+    },
+    {
+      "discount_band": "1-5%",
+      "order_items": 40114,
+      "total_sales": 8172332.92,
+      "total_profit": 933213.85,
+      "avg_profit_per_item": 23.26,
+      "loss_making_pct": 18.69,
+      "late_delivery_pct": 54.66
+    },
+    {
+      "discount_band": "11-15%",
+      "order_items": 30087,
+      "total_sales": 6131172.79,
+      "total_profit": 646082.47,
+      "avg_profit_per_item": 21.47,
+      "loss_making_pct": 18.81,
+      "late_delivery_pct": 54.88
+    },
+    {
+      "discount_band": "16-20%",
+      "order_items": 40116,
+      "total_sales": 8176530.86,
+      "total_profit": 807926.25,
+      "avg_profit_per_item": 20.14,
+      "loss_making_pct": 18.88,
+      "late_delivery_pct": 54.29
+    },
+    {
+      "discount_band": "21-25%",
+      "order_items": 20058,
+      "total_sales": 4088564.63,
+      "total_profit": 369209.46,
+      "avg_profit_per_item": 18.41,
+      "loss_making_pct": 19.03,
+      "late_delivery_pct": 55.8
+    },
+    {
+      "discount_band": "6-10%",
+      "order_items": 40116,
+      "total_sales": 8173764.65,
+      "total_profit": 943058.54,
+      "avg_profit_per_item": 23.51,
+      "loss_making_pct": 18.43,
+      "late_delivery_pct": 54.76
+    }
+  ],
+  "payment_type_risk": [
+    {
+      "payment_type": "PAYMENT",
+      "order_items": 41725,
+      "unique_orders": 15086,
+      "late_delivery_pct": 57.53,
+      "total_sales": 8490351.21
+    },
+    {
+      "payment_type": "DEBIT",
+      "order_items": 69295,
+      "unique_orders": 25340,
+      "late_delivery_pct": 57.22,
+      "total_sales": 14076857.66
+    },
+    {
+      "payment_type": "CASH",
+      "order_items": 19616,
+      "unique_orders": 7249,
+      "late_delivery_pct": 56.63,
+      "total_sales": 4022624.17
+    },
+    {
+      "payment_type": "TRANSFER",
+      "order_items": 49883,
+      "unique_orders": 18077,
+      "late_delivery_pct": 48.54,
+      "total_sales": 10194901.98
+    }
+  ],
+  "monthly_trends": [
+    {
+      "year_month": "2015-01",
+      "order_items": 5322,
+      "unique_orders": 1787,
+      "late_delivery_pct": 54.11,
+      "total_sales": 1051590.08,
+      "total_profit": 111660.74
+    },
+    {
+      "year_month": "2015-02",
+      "order_items": 4729,
+      "unique_orders": 1585,
+      "late_delivery_pct": 54.85,
+      "total_sales": 927009.9,
+      "total_profit": 99140.66
+    },
+    {
+      "year_month": "2015-03",
+      "order_items": 5362,
+      "unique_orders": 1781,
+      "late_delivery_pct": 54.76,
+      "total_sales": 1051253.69,
+      "total_profit": 113778.21
+    },
+    {
+      "year_month": "2015-04",
+      "order_items": 5126,
+      "unique_orders": 1710,
+      "late_delivery_pct": 53.84,
+      "total_sales": 1014463.28,
+      "total_profit": 108083.68
+    },
+    {
+      "year_month": "2015-05",
+      "order_items": 5357,
+      "unique_orders": 1776,
+      "late_delivery_pct": 55.09,
+      "total_sales": 1050478.44,
+      "total_profit": 112147.9
+    },
+    {
+      "year_month": "2015-06",
+      "order_items": 5134,
+      "unique_orders": 1725,
+      "late_delivery_pct": 54.11,
+      "total_sales": 1024006.17,
+      "total_profit": 110147.16
+    },
+    {
+      "year_month": "2015-07",
+      "order_items": 5299,
+      "unique_orders": 1763,
+      "late_delivery_pct": 55.46,
+      "total_sales": 1038081.19,
+      "total_profit": 115624.06
+    },
+    {
+      "year_month": "2015-08",
+      "order_items": 5273,
+      "unique_orders": 1762,
+      "late_delivery_pct": 55.68,
+      "total_sales": 1029494.69,
+      "total_profit": 117979.77
+    },
+    {
+      "year_month": "2015-09",
+      "order_items": 5140,
+      "unique_orders": 1706,
+      "late_delivery_pct": 56.69,
+      "total_sales": 1018338.6,
+      "total_profit": 113467.94
+    },
+    {
+      "year_month": "2015-10",
+      "order_items": 5302,
+      "unique_orders": 1775,
+      "late_delivery_pct": 54.81,
+      "total_sales": 1049154.27,
+      "total_profit": 101757.87
+    },
+    {
+      "year_month": "2015-11",
+      "order_items": 5235,
+      "unique_orders": 1729,
+      "late_delivery_pct": 54.27,
+      "total_sales": 1029120.24,
+      "total_profit": 104427.36
+    },
+    {
+      "year_month": "2015-12",
+      "order_items": 5371,
+      "unique_orders": 1805,
+      "late_delivery_pct": 54.68,
+      "total_sales": 1057840.88,
+      "total_profit": 110641.55
+    },
+    {
+      "year_month": "2016-01",
+      "order_items": 5317,
+      "unique_orders": 1772,
+      "late_delivery_pct": 55.58,
+      "total_sales": 1046308.25,
+      "total_profit": 106780.95
+    },
+    {
+      "year_month": "2016-02",
+      "order_items": 4894,
+      "unique_orders": 1650,
+      "late_delivery_pct": 54.15,
+      "total_sales": 968542.85,
+      "total_profit": 86809.49
+    },
+    {
+      "year_month": "2016-03",
+      "order_items": 5210,
+      "unique_orders": 1764,
+      "late_delivery_pct": 55.76,
+      "total_sales": 1025853.12,
+      "total_profit": 101259.99
+    },
+    {
+      "year_month": "2016-04",
+      "order_items": 5097,
+      "unique_orders": 1706,
+      "late_delivery_pct": 55.23,
+      "total_sales": 1001211.58,
+      "total_profit": 114976.62
+    },
+    {
+      "year_month": "2016-05",
+      "order_items": 5302,
+      "unique_orders": 1763,
+      "late_delivery_pct": 55.66,
+      "total_sales": 1029400.2,
+      "total_profit": 110716.12
+    },
+    {
+      "year_month": "2016-06",
+      "order_items": 5054,
+      "unique_orders": 1690,
+      "late_delivery_pct": 56.85,
+      "total_sales": 1003059.55,
+      "total_profit": 104196.07
+    },
+    {
+      "year_month": "2016-07",
+      "order_items": 5305,
+      "unique_orders": 1758,
+      "late_delivery_pct": 51.93,
+      "total_sales": 1045715.62,
+      "total_profit": 119941.72
+    },
+    {
+      "year_month": "2016-08",
+      "order_items": 5334,
+      "unique_orders": 1766,
+      "late_delivery_pct": 55.27,
+      "total_sales": 1048200.25,
+      "total_profit": 110729.54
+    },
+    {
+      "year_month": "2016-09",
+      "order_items": 5160,
+      "unique_orders": 1730,
+      "late_delivery_pct": 54.98,
+      "total_sales": 1002397.04,
+      "total_profit": 123384.71
+    },
+    {
+      "year_month": "2016-10",
+      "order_items": 5398,
+      "unique_orders": 1776,
+      "late_delivery_pct": 54.78,
+      "total_sales": 1048130.55,
+      "total_profit": 116781.97
+    },
+    {
+      "year_month": "2016-11",
+      "order_items": 5210,
+      "unique_orders": 1721,
+      "late_delivery_pct": 54.63,
+      "total_sales": 1047590.14,
+      "total_profit": 109539.2
+    },
+    {
+      "year_month": "2016-12",
+      "order_items": 5269,
+      "unique_orders": 1763,
+      "late_delivery_pct": 56.06,
+      "total_sales": 1037408.17,
+      "total_profit": 105002.69
+    },
+    {
+      "year_month": "2017-01",
+      "order_items": 5217,
+      "unique_orders": 1745,
+      "late_delivery_pct": 53.61,
+      "total_sales": 1029698.02,
+      "total_profit": 114843.85
+    },
+    {
+      "year_month": "2017-02",
+      "order_items": 4906,
+      "unique_orders": 1614,
+      "late_delivery_pct": 54.67,
+      "total_sales": 992534.9,
+      "total_profit": 115111.07
+    },
+    {
+      "year_month": "2017-03",
+      "order_items": 5347,
+      "unique_orders": 1782,
+      "late_delivery_pct": 55.26,
+      "total_sales": 1048004.78,
+      "total_profit": 118688.9
+    },
+    {
+      "year_month": "2017-04",
+      "order_items": 5212,
+      "unique_orders": 1739,
+      "late_delivery_pct": 53.78,
+      "total_sales": 1038321.62,
+      "total_profit": 115961.06
+    },
+    {
+      "year_month": "2017-05",
+      "order_items": 5317,
+      "unique_orders": 1763,
+      "late_delivery_pct": 53.47,
+      "total_sales": 1105485.32,
+      "total_profit": 115014.64
+    },
+    {
+      "year_month": "2017-06",
+      "order_items": 4951,
+      "unique_orders": 1676,
+      "late_delivery_pct": 53.5,
+      "total_sales": 1032086.49,
+      "total_profit": 110399.29
+    },
+    {
+      "year_month": "2017-07",
+      "order_items": 5318,
+      "unique_orders": 1776,
+      "late_delivery_pct": 54.78,
+      "total_sales": 1104373.36,
+      "total_profit": 113026.7
+    },
+    {
+      "year_month": "2017-08",
+      "order_items": 5305,
+      "unique_orders": 1768,
+      "late_delivery_pct": 56.44,
+      "total_sales": 1109337.17,
+      "total_profit": 131501.16
+    },
+    {
+      "year_month": "2017-09",
+      "order_items": 5189,
+      "unique_orders": 1723,
+      "late_delivery_pct": 54.23,
+      "total_sales": 1143775.11,
+      "total_profit": 122462.39
+    },
+    {
+      "year_month": "2017-10",
+      "order_items": 2255,
+      "unique_orders": 2101,
+      "late_delivery_pct": 53.66,
+      "total_sales": 1073994.17,
+      "total_profit": 113447.17
+    },
+    {
+      "year_month": "2017-11",
+      "order_items": 2055,
+      "unique_orders": 2055,
+      "late_delivery_pct": 55.09,
+      "total_sales": 626914.38,
+      "total_profit": 67791.25
+    },
+    {
+      "year_month": "2017-12",
+      "order_items": 2124,
+      "unique_orders": 2124,
+      "late_delivery_pct": 55.18,
+      "total_sales": 503910.82,
+      "total_profit": 65837.63
+    },
+    {
+      "year_month": "2018-01",
+      "order_items": 2123,
+      "unique_orders": 2123,
+      "late_delivery_pct": 56.29,
+      "total_sales": 331650.12,
+      "total_profit": 33841.89
+    }
+  ]
+}
